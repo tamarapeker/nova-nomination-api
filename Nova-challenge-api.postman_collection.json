@@ -1,0 +1,80 @@
+{
+	"info": {
+		"_postman_id": "c7e71539-2a98-4d53-a0c2-191beae77335",
+		"name": "Nova-challenge-api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "14466383",
+		"_collection_link": "https://martian-astronaut-553267.postman.co/workspace/nova-api-challenge~8fc440fd-beec-4051-b856-78c3eb65df7a/collection/14466383-c7e71539-2a98-4d53-a0c2-191beae77335?action=share&source=collection_link&creator=14466383"
+	},
+	"item": [
+		{
+			"name": "CreateNomination",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjExMTExMTExLTExMTEtMTExMS0xMTExLTExMTExMTExMTExMSIsImVtYWlsIjoiYWRtaW5Abm92YS5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NjExNDMzNDAsImV4cCI6MTc2MTIyOTc0MH0.Sodgyunwmq9krc8A-c26lP9h4IlGW__W_qPUwr0Z6qQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\":\"test5@novatest.com\",\r\n    \"reason\": \"This is the reason why I want to nominate\",\r\n    \"scoreCommunity\": 9,  //0-10\r\n    \"scoreTalent\": 10  //0-10\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/nominations",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"nominations"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ListNominations",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjExMTExMTExLTExMTEtMTExMS0xMTExLTExMTExMTExMTExMSIsImVtYWlsIjoiYWRtaW5Abm92YS5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NjExNDMzNDAsImV4cCI6MTc2MTIyOTc0MH0.Sodgyunwmq9krc8A-c26lP9h4IlGW__W_qPUwr0Z6qQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/nominations",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"nominations"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
